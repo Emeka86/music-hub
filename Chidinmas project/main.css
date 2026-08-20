@@ -1,0 +1,66 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+}
+
+a{
+    font-size: 25px;
+    color: magenta;
+}
+    
+.logo{
+   font-weight: 700; 
+   font-size: 30px;
+   color: orangered;
+   text-align: center;
+   display: block;
+             
+}
+
+nav ul{
+   display: flex;
+    list-style: none;
+}
+
+header{
+    background-color: aqua;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+nav {
+    /* border: 1px solid red; */
+    width: fit-content;
+    margin: auto; 
+}
+
+nav ul li {
+    margin: 10px 20px;
+    font-size: 20px;
+}
+
+ .Hero-section {
+    border: 1px solid red;
+    height: 100vh;
+    background-image: url("./Assets/Hero.jpg");
+    background-repeat:no-repeat ;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+ }
+
+ button {
+    padding: 20px 40px;
+    background-color: yellow;
+    border: none;
+    border-radius: 10px;
+    margin-top: 30px;
+ }
+
+h1 {
+    color:magenta;
+    font-size: 65px;
+}
